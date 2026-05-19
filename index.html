@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Cafetería Escolar - Delicias Estudiantiles</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body id="inicio">
+    <header>
+        <h1>Cafetería Escolar</h1>
+        <p>Energía fresca para tu día de estudio</p>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#temas-lista">Menú</a></li>
+            <li><a href="#tabla-datos">Horarios</a></li>
+        </ul>
+    </nav>
+    <main id="contenedor-estilizado">
+        <section id="bienvenida">
+            <h2>¡Bienvenidos a tu punto de encuentro!</h2>
+            <p>En la cafetería "El mirador" es un espacio donde los alumnos pueden convivir, desayunar y relajarse entre clases.</p>
+            
+            <div class="video-container">
+                <video controls width="100%" poster="portada-video.jpg">
+                    <source src="4.mp4" type="video/mp4">
+                    Tu navegador no soporta la reproducción de videos.
+                </video>
+            </div>
+
+            <a href="#almuerzos" class="btn-accion">Ver el Menú</a>
+        </section>
+
+        <section id="temas-lista">
+            <article class="item-lista" id="almuerzos">
+                <h3>1. Desayunos y Comidas</h3>
+                <p>Variedad de tortas (adobada, cochinita), tacos y empanadas.</p>
+                <div class="video-container">
+                    <img src="1.jpeg" alt="Desayunos y Comidas">
+                </div>
+                <a href="#snacks" class="btn-link">Siguiente: Snacks</a>
+            </article>
+
+            <article class="item-lista" id="snacks">
+                <h3>2. Snacks</h3>
+                <p>Sabritas, galletas, dulces, gelatinas y flan para compartir.</p>
+                <div class="video-container">
+                    <img src="2.jpeg" alt="Snacks variados">
+                </div>
+                <a href="#bebidas" class="btn-link">Siguiente: Bebidas</a>
+            </article>
+
+            <article class="item-lista" id="bebidas">
+                <h3>3. Bebidas</h3>
+                <p>Refrescos, jugos, agua, electrolitos y café caliente.</p>
+                <div class="video-container">
+                    <img src="3.jpeg" alt="Variedad de bebidas">
+                </div>
+                <a href="#tabla-datos" class="btn-link">Siguiente: Horarios</a>
+            </article>
+        </section>
+
+        <section id="tabla-datos">
+            <h2>Horarios de Servicio</h2>
+            <table class="tabla-moderna">
+                <thead>
+                    <tr>
+                        <th>Turno</th>
+                        <th>Horario</th>
+                        <th>Servicio</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>Matutino</td><td>07:00 - 11:00</td><td>Desayunos y Café</td></tr>
+                    <tr><td>Intermedio</td><td>11:00 - 13:00</td><td>Snacks y Bebidas</td></tr>
+                    <tr><td>Vespertino</td><td>13:00 - 16:00</td><td>Comidas Completas</td></tr>
+                    <tr><td>Cierre</td><td>16:00 - 17:00</td><td>Solo cafetería rápida</td></tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+    <footer>
+        <p>© 2026 - Cafetería Escolar "El mirador" | Nutriendo el Futuro</p>
+    </footer>
+</body>
+</html>
+
